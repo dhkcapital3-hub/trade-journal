@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trade-journal"
+version = "0.1.0"
+description = "Small, auditable day-trading journal: closed-trade performance, R-multiples, drawdown, and risk of ruin."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Diana Kwon", email = "godiana1101@gmail.com"}]
+keywords = ["trading", "day-trading", "journal", "performance", "r-multiples", "risk-of-ruin", "finance"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://github.com/dhkcapital3-hub/trade-journal"
+Source = "https://github.com/dhkcapital3-hub/trade-journal"
+"Bug Tracker" = "https://github.com/dhkcapital3-hub/trade-journal/issues"
+
+[project.scripts]
+trade-journal = "trade_journal.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
